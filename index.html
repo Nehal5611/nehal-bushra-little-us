@@ -37,6 +37,13 @@
     .hint{margin:12px 0 0;color:var(--muted);font-size:13px}
     #answer{margin:16px 0 0;padding:14px;border-radius:15px;background:#fff;color:#9c4966;font-weight:750}
     #answer[hidden]{display:none}
+    .love-letter{margin-top:14px;padding:22px;border:1px solid var(--line);border-radius:22px;background:#ffffffc7;text-align:center}
+    .love-letter h2{margin:4px 0 6px;font:700 24px Georgia,serif;color:#58334a}
+    .love-letter p{margin:0 auto 14px;color:var(--muted);font-size:14px}
+    .mail-button{display:inline-flex;align-items:center;gap:8px;border-radius:99px;padding:13px 21px;background:var(--pink);color:white;text-decoration:none;font:750 14px system-ui;box-shadow:0 6px 15px #d0527830;transition:transform .15s,background .15s}
+    .mail-button:hover{background:#d75d80;transform:translateY(-1px)}
+    .mail-button:focus-visible{outline:3px solid #a64468;outline-offset:3px}
+    .email-address{margin:10px auto 0!important;font-size:12px!important}
     .note{margin-top:24px;padding:19px 21px;border-left:3px solid #ee9db3;background:#ffffffa3;border-radius:4px 16px 16px 4px;color:var(--plum)}
     .note strong{display:block;color:#b94e70;margin-bottom:3px}
     footer{text-align:center;margin-top:25px;color:#927e88;font-size:12px}
@@ -75,6 +82,14 @@
       </div>
       <p class="hint">I admit, I'm really hoping for a yes. &#128521;</p>
       <p id="answer" role="status" aria-live="polite" hidden></p>
+    </section>
+
+    <section class="love-letter" aria-labelledby="letter-title">
+      <div class="eyebrow">if you feel like making my day</div>
+      <h2 id="letter-title">Send me a little love letter</h2>
+      <p>Tap below and your email app will open a note addressed to me.</p>
+      <a class="mail-button" href="mailto:nehalahamad00786@gmail.com?subject=A%20little%20love%20letter%20for%20Nehal&amp;body=Hi%20Nehal%2C%0A%0AHere%20is%20my%20little%20love%20letter...%0A%0ALove%2C%0ABushra">Write to Nehal <span aria-hidden="true">&hearts;</span></a>
+      <p class="email-address">nehalahamad00786@gmail.com</p>
     </section>
 
     <footer>Made with a smile by Nehal, for Bushra <span aria-hidden="true">&hearts;</span></footer>
