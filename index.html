@@ -74,7 +74,9 @@
     .choices button,.no-option{min-width:112px;border:0;border-radius:99px;padding:13px 22px;font:750 15px system-ui}
     .choices button{background:var(--pink);color:white;cursor:pointer;box-shadow:0 6px 15px #d0527830}
     .choices button:hover{background:#cc5578;transform:translateY(-1px)}
-    .no-option{display:inline-flex;justify-content:center;align-items:center;background:#f4edf0;color:#806a76;border:1px solid #e7dce1}
+    .no-option{display:inline-flex;justify-content:center;align-items:center;background:#f4edf0;color:#806a76;border:1px solid #e7dce1;cursor:pointer;transition:left .18s ease,top .18s ease}
+    .no-option.floating{position:fixed;z-index:1000}
+    @media(prefers-reduced-motion:reduce){.no-option{transition:none}}
     .hint{margin:12px 0 0;color:var(--muted);font-size:13px}
     #answer{margin:16px auto 0;max-width:560px;padding:14px;border-radius:15px;background:#fff;color:#9c4966;font-weight:750}
     #answer[hidden]{display:none}
@@ -304,10 +306,10 @@
       <div class="eyebrow">one last question for my baby</div>
       <h2 id="invite-title">When we finally meet, will you go on our first date with me?</h2>
       <p class="invite-copy">Bushra, we can choose Kolkata or Delhi together, pick a day that feels right for us, and make our very first date a beautiful little beginning. I cannot wait to see where our story goes, sweetheart.</p>
-      <p class="question">Will you say yes, my Bushra? <span aria-hidden="true">&hearts;</span></p>
+      <p class="question">Will you be mine, Bushra? <span aria-hidden="true">&hearts;</span></p>
       <div class="choices" aria-label="Choose your answer">
         <button id="yes" type="button">Yes, baby! &#128150;</button>
-        <span class="no-option" aria-label="No option">No &#128579;</span>
+        <button id="no" class="no-option" type="button">No &#128579;</button>
       </div>
       <p class="hint">I'm hoping I get to save this as my favorite yes. &#128521;</p>
       <p id="answer" role="status" aria-live="polite" hidden></p>
@@ -331,7 +333,41 @@
       document.getElementById("date-idea").textContent = dateIdeas[nextIdea];
     });
 
+    const noButton = document.getElementById("no");
+    let noTries = 0;
+    const resetNoPosition = () => {
+      noButton.classList.remove("floating");
+      noButton.style.removeProperty("left");
+      noButton.style.removeProperty("top");
+    };
+    const showAnswer = (message) => {
+      const answer = document.getElementById("answer");
+      answer.textContent = message;
+      answer.hidden = false;
+    };
+    const dodgeNoButton = () => {
+      if (noTries >= 3) return;
+      noTries += 1;
+      const width = noButton.offsetWidth;
+      const height = noButton.offsetHeight;
+      const maxLeft = Math.max(8, window.innerWidth - width - 8);
+      const maxTop = Math.max(8, window.innerHeight - height - 8);
+      noButton.classList.add("floating");
+      noButton.style.left = Math.round(Math.random() * maxLeft) + "px";
+      noButton.style.top = Math.round(Math.random() * maxTop) + "px";
+      if (noTries >= 3) {
+        resetNoPosition();
+        showAnswer("Aww, you caught my little dodge, baby 😅 Your answer is always yours, and I’ll respect it. 💗");
+      }
+    };
+    noButton.addEventListener("pointerenter", dodgeNoButton);
+    noButton.addEventListener("click", () => {
+      resetNoPosition();
+      showAnswer("I hear you, Bushra. No pressure at all; your comfort and choice matter to me. 💛");
+    });
+
     document.getElementById("yes").addEventListener("click", () => {
+      resetNoPosition();
       const answer = document.getElementById("answer");
       answer.textContent = "Then it is a date, baby! We will plan it together, choose a place that feels right for both of us, and make our first hello unforgettable. - Nehal";
       answer.hidden = false;
