@@ -82,13 +82,37 @@
     @media(max-width:720px){.poetry{grid-template-columns:1fr}.poem{padding:20px}.poem blockquote{font-size:24px}}
     @media(max-width:600px){.page{width:min(100% - 20px,900px);padding-top:12px}.top{margin-bottom:16px}.nav{gap:6px}.nav a{padding:6px 9px;font-size:11px}.hero{padding:39px 16px 30px;border-radius:25px}.stats{gap:7px}.stat{padding:11px 7px}.stat strong{font-size:22px}.stat span{font-size:10px}.section{margin-top:32px}.grid-2,.fancy-words{grid-template-columns:1fr}.step{grid-template-columns:43px 1fr;gap:10px;padding:15px 13px}.number{width:36px;height:36px}.card{padding:17px}.route{gap:10px}.city{padding:8px 11px}.route-line{width:min(15vw,75px)}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  
+    .metaphor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+    .metaphor-card{padding:18px 16px 19px;border:1px solid var(--line);border-radius:21px;background:linear-gradient(155deg,#fff,#fff3f7);text-align:center}
+    .metaphor-card svg{width:100%;height:125px;display:block;margin:0 auto 5px}
+    .metaphor-card h3{margin:3px 0 5px;color:#53365b;font:700 20px Georgia,serif}
+    .metaphor-card p{margin:0;color:var(--muted);font-size:14px}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .photo{overflow:hidden;margin:0;border:1px solid var(--line);border-radius:20px;background:white;box-shadow:0 9px 26px #7e39550d}
+    .photo a{display:block;overflow:hidden;background:#f7edf2}
+    .photo img{display:block;width:100%;height:280px;object-fit:cover;transition:transform .25s}
+    .photo a:hover img{transform:scale(1.035)}
+    .photo figcaption{padding:12px 14px 14px}
+    .photo strong{display:block;color:#53365b;font:700 17px Georgia,serif}
+    .photo span{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+    .fun-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+    .fun-maker{margin-top:13px;padding:21px;text-align:center;border:1px solid #f3d8df;border-radius:24px;background:linear-gradient(135deg,#fff0f3,#fff9f3)}
+    .fun-maker .idea{min-height:55px;max-width:650px;margin:10px auto 14px;color:#58334a;font:700 clamp(20px,4vw,26px)/1.4 Georgia,serif}
+    .love-notes{display:grid;gap:10px}
+    details.love-note{padding:0 18px;border:1px solid var(--line);border-radius:18px;background:#fff}
+    details.love-note summary{padding:15px 0;color:#8f496a;font:700 17px Georgia,serif;cursor:pointer}
+    details.love-note p{margin:0 0 16px;color:var(--muted)}
+    @media(max-width:760px){.gallery{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.metaphor-grid{grid-template-columns:1fr}.metaphor-card{display:grid;grid-template-columns:105px 1fr;gap:3px 12px;align-items:center;text-align:left}.metaphor-card svg{grid-row:span 2;height:90px}.gallery{gap:9px}.photo img{height:210px}.photo figcaption{padding:10px}.photo strong{font-size:15px}.fun-grid{grid-template-columns:1fr}}
+
   </style>
 </head>
 <body>
   <main class="page">
     <header class="top"><div class="brand"><span class="heart" aria-hidden="true">&hearts;</span> a little love note from Nehal</div><span class="pill">written for my baby</span></header>
     <nav class="nav" aria-label="Page sections">
-      <a href="#our-story">Our story</a><a href="#first-meet">First meeting</a><a href="#poetry">Shayari</a><a href="#question">My question</a>
+      <a href="#our-story">Our story</a><a href="#love">Love signs</a><a href="#gallery">Gallery</a><a href="#first-meet">Date plans</a><a href="#fun">Fun things</a><a href="#letters">Love letters</a><a href="#poetry">Shayari</a><a href="#question">My question</a>
     </nav>
 
     <section class="hero">
@@ -130,6 +154,67 @@
       </div>
     </section>
 
+
+    <section class="section" id="love">
+      <div class="section-heading"><span class="eyebrow">three little comparisons, just for you</span><h2>My love, in pictures</h2></div>
+      <p class="section-intro">Baby, sometimes a picture says what a long message cannot. Here are three tiny ways I think of us.</p>
+      <div class="metaphor-grid">
+        <article class="metaphor-card">
+          <svg viewBox="0 0 220 130" role="img" aria-label="A crescent moon beside the sun and little stars">
+            <defs><radialGradient id="moonGlow"><stop stop-color="#fff5d7"/><stop offset="1" stop-color="#e9b9de"/></radialGradient></defs>
+            <circle cx="144" cy="62" r="28" fill="#f3c778"/><g fill="#fff0b3"><path d="M144 14v10M144 100v10M96 62h10M182 62h10M110 28l7 7M171 89l7 7M178 28l-7 7M117 89l-7 7"/></g>
+            <circle cx="91" cy="66" r="43" fill="url(#moonGlow)"/><circle cx="110" cy="47" r="39" fill="#fff5f3"/>
+            <g fill="#fff"><circle cx="41" cy="35" r="2"/><circle cx="67" cy="107" r="2"/><circle cx="199" cy="95" r="2"/></g>
+          </svg>
+          <h3>The moon and sunlight</h3><p>The moon wears a silver glow borrowed from the sun; my days borrow their brightest smiles from you. My baby, life feels more luminous with you in it.</p>
+        </article>
+        <article class="metaphor-card">
+          <svg viewBox="0 0 220 130" role="img" aria-label="A constellation of stars connected across a night sky">
+            <defs><linearGradient id="skyLine"><stop stop-color="#e7a8c4"/><stop offset="1" stop-color="#9d8bc9"/></linearGradient></defs>
+            <path d="M36 91 75 43 113 75 157 32 189 82" fill="none" stroke="url(#skyLine)" stroke-width="2" stroke-dasharray="4 5"/>
+            <g fill="#fff1bd"><circle cx="36" cy="91" r="7"/><circle cx="75" cy="43" r="9"/><circle cx="113" cy="75" r="6"/><circle cx="157" cy="32" r="8"/><circle cx="189" cy="82" r="6"/></g>
+            <g fill="#fff"><circle cx="50" cy="31" r="2"/><circle cx="134" cy="106" r="2"/><circle cx="198" cy="22" r="2"/><circle cx="22" cy="63" r="2"/></g>
+          </svg>
+          <h3>Stars and the night sky</h3><p>Stars make a dark sky feel full of wonder; you make the miles between Delhi and Kolkata feel like part of one shared story.</p>
+        </article>
+        <article class="metaphor-card">
+          <svg viewBox="0 0 220 130" role="img" aria-label="A pink flower turning toward a warm sunrise">
+            <circle cx="168" cy="44" r="25" fill="#f4ca79"/><path d="M168 10v11M168 67v11M134 44h11M191 44h11M144 20l8 8M185 60l8 8M192 20l-8 8M151 60l-8 8" stroke="#efce89" stroke-width="4" stroke-linecap="round"/>
+            <path d="M88 117c5-30 6-48 5-67" fill="none" stroke="#72a878" stroke-width="5" stroke-linecap="round"/><path d="M91 91c-24-21-37-11-39 2 16 7 29 8 39-2M93 103c18-20 32-15 37-4-12 12-24 17-37 4" fill="#8ab583"/>
+            <g fill="#e78caf"><ellipse cx="93" cy="37" rx="12" ry="22"/><ellipse cx="93" cy="37" rx="12" ry="22" transform="rotate(72 93 60)"/><ellipse cx="93" cy="37" rx="12" ry="22" transform="rotate(144 93 60)"/><ellipse cx="93" cy="37" rx="12" ry="22" transform="rotate(216 93 60)"/><ellipse cx="93" cy="37" rx="12" ry="22" transform="rotate(288 93 60)"/></g><circle cx="93" cy="60" r="9" fill="#f2cc76"/>
+          </svg>
+          <h3>A flower and the morning</h3><p>A flower turns toward the morning light; across every mile, my thoughts find their way back to you, Bushra.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="section-heading"><span class="eyebrow">a gallery of my favorite glimpses</span><h2>Your little corner of the stars</h2></div>
+      <p class="section-intro">Every picture feels like a small keepsake from you to me. Tap any photo to see it larger, baby.</p>
+      <div class="gallery">
+        <figure class="photo"><a href="assets/gallery/bushra-bangles-closeup.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/gallery/bushra-bangles-closeup.jpg" alt="Bushra's hand with henna and pink bangles against a pink outfit" loading="lazy" decoding="async"></a><figcaption><strong>All dressed in pink</strong><span>And somehow, still the brightest thing in my day.</span></figcaption></figure>
+        <figure class="photo"><a href="assets/gallery/bushra-mehndi-heart.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/gallery/bushra-mehndi-heart.jpg" alt="A heart drawn in henna on a palm, with pink bangles" loading="lazy" decoding="async"></a><figcaption><strong>A little heart in henna</strong><span>It made me smile because you already have mine.</span></figcaption></figure>
+        <figure class="photo"><a href="assets/gallery/bushra-watch.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/gallery/bushra-watch.jpg" alt="A delicate watch on a wrist over soft lavender fabric" loading="lazy" decoding="async"></a><figcaption><strong>Our time, someday</strong><span>Saving up all my favorite moments for us.</span></figcaption></figure>
+        <figure class="photo"><a href="assets/gallery/bushra-portrait-pink.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/gallery/bushra-portrait-pink.jpg" alt="Bushra taking a selfie in a floral outfit" loading="lazy" decoding="async"></a><figcaption><strong>Your face, my favorite view</strong><span>A smile from you can soften my whole day.</span></figcaption></figure>
+        <figure class="photo"><a href="assets/gallery/bushra-kolkata-look.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/gallery/bushra-kolkata-look.jpg" alt="A festive embroidered outfit and embellished flats in Kolkata" loading="lazy" decoding="async"></a><figcaption><strong>A Kolkata little moment</strong><span>Your city looks a little more magical through your eyes.</span></figcaption></figure>
+        <figure class="photo"><a href="assets/gallery/bushra-portrait-grey.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/gallery/bushra-portrait-grey.jpg" alt="Bushra in a grey outfit with pink earrings and a dark watch" loading="lazy" decoding="async"></a><figcaption><strong>Your quiet sparkle</strong><span>One more lovely glimpse I get to keep close.</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="fun">
+      <div class="section-heading"><span class="eyebrow">small joys for the days between</span><h2>Fun things for my baby and me</h2></div>
+      <div class="fun-grid">
+        <article class="card"><div class="icon" aria-hidden="true">&#9749;</div><h3>Same-time chai</h3><p>Make our favorite drink in two cities and have a little video date, as if the miles took a break.</p></article>
+        <article class="card"><div class="icon" aria-hidden="true">&#127925;</div><h3>One song each</h3><p>Swap a song that sounds like today. We can slowly build a playlist for our story.</p></article>
+        <article class="card"><div class="icon" aria-hidden="true">&#127769;</div><h3>Moon check-in</h3><p>If the moon is out, send me a photo of your sky. I will look up from Delhi and send you mine.</p></article>
+        <article class="card"><div class="icon" aria-hidden="true">&#128172;</div><h3>Three little questions</h3><p>Ask one silly question, one dreamy question, and one thing we are grateful for.</p></article>
+      </div>
+      <div class="fun-maker">
+        <div class="eyebrow">a tiny daydream generator</div><p class="idea" id="date-idea" aria-live="polite">Pick a little plan for our next sweet moment together.</p>
+        <button class="button" id="idea-button" type="button">Give us a daydream <span aria-hidden="true">✦</span></button>
+      </div>
+    </section>
+
     <section class="section" id="first-meet">
       <div class="section-heading"><span class="eyebrow">a dream we can plan together</span><h2>Our first-meeting day</h2></div>
       <p class="quote-intro">No pressure and no perfect-movie expectations, baby. Just a sweet day that feels like us, planned together and at a pace that feels right for both of us.</p>
@@ -143,7 +228,7 @@
     </section>
 
     <section class="section">
-      <div class="section-heading"><span class="eyebrow">our future, one lovely first at a time</span><h2>Little plans I dream about</h2></div>
+      <div class="section-heading"><span class="eyebrow">our future, one lovely first at a time</span><h2>Our future date plans</h2></div>
       <div class="grid-2">
         <article class="card"><div class="icon" aria-hidden="true">&#9749;</div><h3>Our first proper date</h3><p>A relaxed day in Kolkata or Delhi, picked by both of us. Somewhere we can eat something tasty, tell stories, and forget to look at the clock.</p></article>
         <article class="card"><div class="icon" aria-hidden="true">&#127926;</div><h3>Our shared playlist</h3><p>One song from your day and one from mine, until our playlist becomes a little diary of Delhi, Kolkata, and us.</p></article>
@@ -197,6 +282,17 @@
       </article>
     </section>
 
+
+    <section class="section" id="letters">
+      <div class="section-heading"><span class="eyebrow">little notes, for different kinds of days</span><h2>Love letters for my baby</h2></div>
+      <p class="section-intro">Open whichever one you need, sweetheart. I wrote each one for a small moment in our story.</p>
+      <div class="love-notes">
+        <details class="love-note"><summary>Open this when the miles feel long</summary><p>My Bushra, I know Delhi and Kolkata are not next door. Still, there is a quiet closeness in knowing we are both looking toward a future we get to plan together. Take this as a long-distance hug in words, and a reminder that I am cheering for you from here.</p></details>
+        <details class="love-note"><summary>Open this when you imagine our first hello</summary><p>Baby, I think we will both have butterflies. We can smile, take our time, and let that first moment be gentle and real. I do not need it to be perfect; I just want us both to feel happy we finally made it to the same place.</p></details>
+        <details class="love-note"><summary>Open this on an ordinary day</summary><p>Just in case nobody has told you today: you are cherished, Bushra. I hope something makes you laugh, I hope you feel proud of yourself, and I hope you remember that there is someone in Delhi who is very glad you are in his life.</p></details>
+      </div>
+    </section>
+
     <section class="section love-letter" aria-labelledby="letter-title">
       <div class="section-heading"><span class="eyebrow">if you feel like making my day</span><h2 id="letter-title">Send me a little love letter</h2></div>
       <p>Tap below and your email app will open a note addressed to me.</p>
@@ -220,6 +316,21 @@
     <footer>Made with all my love, from Nehal in Delhi to Bushra in Kolkata <span aria-hidden="true">&hearts;</span><br>Three years behind us; a whole future of little firsts ahead.</footer>
   </main>
   <script>
+    const dateIdeas = [
+      "A slow Kolkata walk, a warm cup of chai, and all the stories we saved for our first hello.",
+      "A little café date: you choose the sweets, I choose the playlist, and we take our time.",
+      "A photo walk through a place you love, with a stop for something delicious.",
+      "A sunset call from two cities, planning the first day we get to share one sky in person.",
+      "A simple evening together: street food, laughter, and no hurry to say goodbye."
+    ];
+    let lastIdea = -1;
+    document.getElementById("idea-button").addEventListener("click", () => {
+      let nextIdea;
+      do { nextIdea = Math.floor(Math.random() * dateIdeas.length); } while (dateIdeas.length > 1 && nextIdea === lastIdea);
+      lastIdea = nextIdea;
+      document.getElementById("date-idea").textContent = dateIdeas[nextIdea];
+    });
+
     document.getElementById("yes").addEventListener("click", () => {
       const answer = document.getElementById("answer");
       answer.textContent = "Then it is a date, baby! We will plan it together, choose a place that feels right for both of us, and make our first hello unforgettable. - Nehal";
@@ -228,4 +339,3 @@
   </script>
 </body>
 </html>
-
